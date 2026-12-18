@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="170" viewBox="0 0 1000 170">
+<defs>
+  <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#FF2E88"/><stop offset=".5" stop-color="#8B5CF6"/><stop offset="1" stop-color="#3B82F6"/>
+  </linearGradient>
+  <linearGradient id="brandAnim" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#FF2E88"><animate attributeName="stop-color" values="#FF2E88;#8B5CF6;#3B82F6;#FF2E88" dur="6s" repeatCount="indefinite"/></stop>
+    <stop offset="1" stop-color="#3B82F6"><animate attributeName="stop-color" values="#3B82F6;#FF2E88;#8B5CF6;#3B82F6" dur="6s" repeatCount="indefinite"/></stop>
+  </linearGradient>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur in="SourceAlpha" stdDeviation="3" result="b"/>
+    <feFlood flood-color="#8B5CF6" flood-opacity=".7"/><feComposite in2="b" operator="in" result="halo"/>
+    <feMerge><feMergeNode in="halo"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="blur" x="-150%" y="-150%" width="400%" height="400%"><feGaussianBlur stdDeviation="40"/></filter>
+  
+</defs>
+<g transform="translate(0 10)">
+  <rect width="490" height="150" rx="18" fill="#16122E"/>
+  <rect width="490" height="150" rx="18" fill="none" stroke="#FF2E88" stroke-width="2.5">
+    <animate attributeName="stroke-opacity" values=".45;1;.45" dur="3s" begin="0.0s" repeatCount="indefinite"/></rect>
+  <rect x="20" y="18" width="36" height="5" rx="2.5" fill="#FF2E88"/>
+  <text x="20" y="80" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="50" font-weight="800" fill="#FF2E88">7 yrs</text>
+  <text x="20" y="110" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#fff">Software Developer in Test</text>
+  <text x="20" y="133" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#B9B3D6">automation, CI/CD, quality gates</text>
+</g><g transform="translate(510 10)">
+  <rect width="490" height="150" rx="18" fill="#16122E"/>
+  <rect width="490" height="150" rx="18" fill="none" stroke="#8B5CF6" stroke-width="2.5">
+    <animate attributeName="stroke-opacity" values=".45;1;.45" dur="3s" begin="0.4s" repeatCount="indefinite"/></rect>
+  <rect x="20" y="18" width="36" height="5" rx="2.5" fill="#8B5CF6"/>
+  <text x="20" y="80" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="50" font-weight="800" fill="#8B5CF6">2 yrs</text>
+  <text x="20" y="110" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700" fill="#fff">AI Engineer</text>
+  <text x="20" y="133" font-family="'Segoe UI', -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="15" fill="#B9B3D6">LLM features and AI evaluation</text>
+</g>
+</svg>
